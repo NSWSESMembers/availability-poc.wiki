@@ -4,11 +4,12 @@ Every developer needs to follow the following structure and naming with the mobi
 
 ## Root Folders
 1. Components
-2. NativeModules
-3. Resources
-4. Screens
-5. Store
-6. Util
+2. Fixtures
+3. NativeModules
+4. Resources
+5. Screens
+6. Store
+7. Util
 
 ## Folders Explanation
 ### 1. Components
@@ -26,8 +27,8 @@ This folder contains the **.js** files pointing to the **Android/iOS Native Modu
 
 ### 3. Resources
 This folder contains the following files and folders:
-* Images [Folder containing the .PNG/.JPG image resources needed to be used in the project]
-* Colors.js [General project colours]
-* Dimens.js [General Font Sizes and Dimensions]
-* Strings.js [General texts being used across the app]
-* Styles.js [General styles being used across the app]
+* Images **[Folder containing the .PNG/.JPG image resources needed to be used in the project]**
+* Colors.js **[General project colours]**
+* Dimens.js **[General Font Sizes and Dimensions]**
+* Strings.js **[General texts being used across the app]**
+* Styles.js **[General styles being used across the app]**
