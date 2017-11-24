@@ -25,3 +25,9 @@ Components have to be Stateless components.
 This folder contains the **.js** files pointing to the **Android/iOS Native Modules** and must be in the same name with the actual native module.
 
 ### 3. Resources
+This folder contains the following files and folders:
+* Images [Folder containing the .PNG/.JPG image resources needed to be used in the project]
+* Colors.js [General project colours]
+* Dimens.js [General Font Sizes and Dimensions]
+* Strings.js [General texts being used across the app]
+* Styles.js [General styles being used across the app]
