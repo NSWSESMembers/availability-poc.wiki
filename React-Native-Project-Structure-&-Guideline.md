@@ -18,6 +18,7 @@ So as an example a CustomList component folder structure will be like the follow
 * * CustomList
 * * * Index.js
 * * * Styles.js
+
 Components have to be Stateless components.
 
 ### 2. Native Modules
