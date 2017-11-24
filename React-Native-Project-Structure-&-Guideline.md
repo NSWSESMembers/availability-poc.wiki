@@ -22,4 +22,6 @@ So as an example a CustomList component folder structure will be like the follow
 Components have to be Stateless components.
 
 ### 2. Native Modules
- 
+This folder contains the **.js** files pointing to the **Android/iOS Native Modules** and must be in the same name with the actual native module.
+
+### 3. Resources
