@@ -12,4 +12,4 @@ Every developer needs to follow the following structure and naming with the mobi
 
 ## Folders Explanation
 ### 1. Components
-We keep the reusable components in this folder. Each component has its own folder containing a **<ComponentName>.js**. Component name must start with a capital letter. Styles of the component which are specific to the component reside in the same folder with the name of Styles.js. **Shared** styles reside in the **Styles.js** file inside the **Resources** folder. 
+We keep the reusable components in this folder. Each component has its own folder containing a **ComponentName.js**. Component name must start with a capital letter. Styles of the component which are specific to the component reside in the same folder with the name of Styles.js. **Shared** styles reside in the **Styles.js** file inside the **Resources** folder. 
