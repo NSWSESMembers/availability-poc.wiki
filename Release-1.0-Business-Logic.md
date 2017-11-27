@@ -17,3 +17,8 @@
 13. Ability to search for a specific date or date range to view availability
 14. About Us page
 15. Ability to create teams within a unit eg Wollongong unit has multiple teams managed by team leaders. Would need to be able to filter screens, reports and messaging by these groups.
+16. Display each member’s immunisation status on the Member Availability App. High level indication only as there are privacy restrictions stopping the display of the detail status of each member’s immunisation record.
+17. If a mobile device has no connectivity allow the user to update the app offline (and changes load automatically once connectivity is restored)
+18. Integration with beacon
+19. Integration with SAP
+20. The solution shall display rolled up capabilities by their corresponding codes. E.g. RCR = Road Crash Rescue, GLR = General Land Rescue (Full set of codes and corresponding capabilities to be determined)
