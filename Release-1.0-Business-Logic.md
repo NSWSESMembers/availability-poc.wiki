@@ -12,3 +12,4 @@
 8. Allowing dual unit members to choose which unit they are nominating their availability for
 9. Keeping users logged in once they signed in to the app
 10. Allowing specified users to record comments against members availability
+11. Allowing all users to immediately view amended data once a change has been made (real time updates)
