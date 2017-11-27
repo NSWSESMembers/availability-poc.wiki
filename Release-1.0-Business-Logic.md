@@ -35,3 +35,7 @@
 31. Allowing authorised users to notify users who responded yes to a job, that they are not required. (Message detail yet to be determined).
 32. When a user responds yes to a job, the solution shall calculate an eta to unit and eta to job location based on their actual location.
 33. Allowing users to change the eta for when they will arrive at the job when the meeting point is different to the unit address, or they are not at their home address.
+34. Allowing users to change their initial yes/no response.
+35. Allowing users to enable/disable geo location tracking in their settings. When enabled this will then show their location and ETA in relation to a job once they have responded yes to a job until they are either stooddown from a team or the team is stooddown or the job is complete.
+36. Mobile device users should receive notifications regardless of whether or not the user is logged into the app
+37. Allowing users to select whether they will meet at the unit headquarters or at the job location
