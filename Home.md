@@ -18,3 +18,4 @@ https://www.facebook.com/groups/126748784745892/133478080739629/
 https://github.com/NSWSESMembers/availability-poc/wiki/Release-1.0-Screens
 
 ### beacon API Methods
+https://github.com/NSWSESMembers/availability-poc/wiki/beacon-API-Methods
