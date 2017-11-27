@@ -13,3 +13,5 @@
 9. Keeping users logged in once they signed in to the app
 10. Allowing specified users to record comments against members availability
 11. Allowing all users to immediately view amended data once a change has been made (real time updates)
+12. On/Off availability functionality max length should be able to equal the maximum time for an entry (e.g 1 year)
+13. Ability to search for a specific date or date range to view availability
