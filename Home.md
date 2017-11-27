@@ -1,6 +1,6 @@
 Welcome to the SES Availability App wiki!
 
-## Useful links
+### Useful links
 * Discord (excellent for real-time collaboration via voice or text)
 https://discordapp.com/invite/xYVxDwF
 * Google docs directory for note-taking/diagrams:
@@ -14,5 +14,7 @@ https://www.facebook.com/groups/126748784745892/133478080739629/
 * GraphQL API explorer: https://ses-availability-api.herokuapp.com/graphiql
 
 
-## App POC Screens
+### App POC Screens
 https://github.com/NSWSESMembers/availability-poc/wiki/Release-1.0-Screens
+
+### beacon API Methods
