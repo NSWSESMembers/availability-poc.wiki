@@ -27,3 +27,11 @@
 23. Allowing users (available and unavailable) to respond to jobs regarding their attendance with a 'yes' or 'no'.
 24. Notifying the requesting user when a member has responded 'yes' 'or 'no' to a job.
 25. Allowing authorised users to view a list of users who have responded 'yes' and 'no' to a job.
+26. Allowing authorised users to see updates to the list of users responding yes to a job in real time.
+27. Allowing users who have responded yes to a job, to see other users who have also responded yes to that job.
+28. Allowing all unit users, to see updates to the list of users responding yes to a job, in real time
+29. Allowing authorised users to send further notifications to users, or groups of users, of their choosing who have responded 'yes' to a job
+30. Allowing authorised users to create teams from those users who have responded yes to a job. (beacon and availability solution integration point).
+31. Allowing authorised users to notify users who responded yes to a job, that they are not required. (Message detail yet to be determined).
+32. When a user responds yes to a job, the solution shall calculate an eta to unit and eta to job location based on their actual location.
+33. Allowing users to change the eta for when they will arrive at the job when the meeting point is different to the unit address, or they are not at their home address.
