@@ -22,3 +22,6 @@
 18. Integration with beacon
 19. Integration with SAP
 20. The solution shall display rolled up capabilities by their corresponding codes. E.g. RCR = Road Crash Rescue, GLR = General Land Rescue (Full set of codes and corresponding capabilities to be determined)
+21. Integration with the currency source of truth solution
+22. Allowing authorised users to send notifications to members about to be deployed including all deployment information: i.e. deployment dates (start, finish, and travel dates), times, location (where they’re being deployed to – region and unit if applicable), role, accommodation details etc
+23. Allowing users (available and unavailable) to respond to jobs regarding their attendance with a 'yes' or 'no'.
