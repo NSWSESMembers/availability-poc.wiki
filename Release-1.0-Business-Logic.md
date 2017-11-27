@@ -25,3 +25,5 @@
 21. Integration with the currency source of truth solution
 22. Allowing authorised users to send notifications to members about to be deployed including all deployment information: i.e. deployment dates (start, finish, and travel dates), times, location (where they’re being deployed to – region and unit if applicable), role, accommodation details etc
 23. Allowing users (available and unavailable) to respond to jobs regarding their attendance with a 'yes' or 'no'.
+24. Notifying the requesting user when a member has responded 'yes' 'or 'no' to a job.
+25. Allowing authorised users to view a list of users who have responded 'yes' and 'no' to a job.
