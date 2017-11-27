@@ -9,3 +9,6 @@
 5. Allowing users to override a single day within a pattern without breaking the ongoing pattern
 6. Allowing users to set their time preferences for when indicating times available/not available. i.e. 15 min blocks, 30 min blocks, Hourly blocks etc
 7. The app needs to assume the user is available by default if no changes have been made to their availability/non- availability
+8. Allowing dual unit members to choose which unit they are nominating their availability for
+9. Keeping users logged in once they signed in to the app
+10. Allowing specified users to record comments against members availability
