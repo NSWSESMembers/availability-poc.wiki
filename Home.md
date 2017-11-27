@@ -1,4 +1,4 @@
-# Welcome to the SES Availability App wiki!
+Welcome to the SES Availability App wiki!
 
 ## Useful links
 * Discord (excellent for real-time collaboration via voice or text)
