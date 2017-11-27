@@ -6,3 +6,6 @@
 2. Allowing members to edit their availability
 3. Allowing users to specify whether or not they receive requests regardless of their current availability status
 4. Allowing users to create availability patterns, including part hours (e.g 9-5 worker)
+5. Allowing users to override a single day within a pattern without breaking the ongoing pattern
+6. Allowing users to set their time preferences for when indicating times available/not available. i.e. 15 min blocks, 30 min blocks, Hourly blocks etc
+7. The app needs to assume the user is available by default if no changes have been made to their availability/non- availability
