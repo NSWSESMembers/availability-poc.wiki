@@ -2,6 +2,8 @@
 
 ## Availability
 
+### Availability Entry 
+
 1. Availability is measured in time increments that are either:
 
 * Day(s) of the week
@@ -14,18 +16,35 @@
 * Job Type (Immediate response, non response, OOAA deployments)
 * Unit (for dual-unit members)
 
-4. User is available by default if no changes have been made to their availability/non-availability (is this to all job types?)
+4. User is available by default if no changes have been made to their availability/non-availability.
 
-5. User can mark themselves unavailable for a maximum duration of 1 year
+5. User can mark themselves unavailable (for a maximum duration of 1 year)
 
 6. User can override a single day (available or unavailable?) within a pattern without breaking the ongoing pattern
 
-7. User can record additional comments against their availability
+7. User can record additional comments against their availability (assume for each job type/unit?)
+
+### Availability Views
+
+1. Ability to search for a specific date or date range to view availability
 
 ### Availability Settings
 
 1. Allowing users to specify whether or not they receive requests regardless of their current availability status
+
 2. Allowing users to set their time preferences for when indicating times available/not available. i.e. 15 min blocks, 30 min blocks, Hourly blocks etc
+
+## Person Detail
+
+1. Display each member’s immunisation status on the Member Availability App (high level indication only)
+
+2. The solution shall display rolled up capabilities by their corresponding codes. E.g. RCR = Road Crash Rescue, GLR = General Land Rescue (Full set of codes and corresponding capabilities to be determined)
+
+3. Integration with the currency source of truth solution
+
+## Deployment 
+
+1. Allowing authorised users to send notifications to members about to be deployed including all deployment information: i.e. deployment dates (start, finish, and travel dates), times, location (where they’re being deployed to – region and unit if applicable), role, accommodation details etc
 
 ## Authentication
 
@@ -37,6 +56,9 @@
 
 ## Integration
 
+## Mobile  
+
+[1.73](2) If a mobile device has no connectivity allow the user to update the app offline (and changes load automatically once connectivity is restored)
 
 
 ## UI Requirements
@@ -47,15 +69,12 @@
 
 
 
-13. Ability to search for a specific date or date range to view availability
-14. About Us page
-16. Display each member’s immunisation status on the Member Availability App. High level indication only as there are privacy restrictions stopping the display of the detail status of each member’s immunisation record.
-17. If a mobile device has no connectivity allow the user to update the app offline (and changes load automatically once connectivity is restored)
+17. 
 18. Integration with beacon
 19. Integration with SAP
-20. The solution shall display rolled up capabilities by their corresponding codes. E.g. RCR = Road Crash Rescue, GLR = General Land Rescue (Full set of codes and corresponding capabilities to be determined)
-21. Integration with the currency source of truth solution
-22. Allowing authorised users to send notifications to members about to be deployed including all deployment information: i.e. deployment dates (start, finish, and travel dates), times, location (where they’re being deployed to – region and unit if applicable), role, accommodation details etc
+
+21. 
+22. 
 23. Allowing users (available and unavailable) to respond to jobs regarding their attendance with a 'yes' or 'no'.
 24. Notifying the requesting user when a member has responded 'yes' 'or 'no' to a job.
 25. Allowing authorised users to view a list of users who have responded 'yes' and 'no' to a job.
