@@ -1,3 +1,61 @@
+
+
+
+***
+
+## Phase 1 Requirements
+
+### Availability 
+
+**[1.39]** For every unit a person is associated with availability can be recorded for the following types:
+
+- **[1.3]** Immediate Response (15mins)
+- **[1.4]** Non-Response (tree job 1-2 hours)
+- **[1.5]** OOAA Deployments
+
+**[1.2]** Availability can be recorded as a day of the week or specific times of the day (e.g. 5p-10p). _
+
+**[1.37]** For usability, the default time increments for availability can be configured (e.g. 15min, 30min, 1hr, 3hr, 6hr, 12hr, 24hr). The default is 1hr (assumed).
+
+**[1.38]** If availability is not recorded, a person is considered available.
+
+**[1.29]** Recurring availability can be repeated and applied to all futures dates (e.g. Mon-Thurs 5-10p). 
+
+**[1.30]** At any time, a pattern of availability may be overridden for a single day without breaking the ongoing pattern. 
+
+**[1.7]** Availability (future) can be edited at any time.
+
+**[1.47]** Users may optionally record notes against any availability.
+
+**[1.54]** A user may mark themselves as unavailable until a specified date (maximum 1 year).
+
+
+
+
+
+### Job Response
+
+### Usability
+
+_[1.50]_ On time sensitive screens (availability, job details), data should be real time (refreshed automatically when changes are made)
+
+## Phase 2 Requirements
+
+### Usability 
+
+_[1.73]_ If a mobile device has no connectivity allow the user to update the app offline (and changes load automatically once connectivity is restored)
+
+
+
+
+
+
+
+
+
+
+-----
+
 # Requirements
 
 ## Availability
@@ -87,55 +145,6 @@
 15. Allowing users to select whether they will meet at the unit headquarters or at the job location
 
 ## Usability Requirements  
-
-
-
-
-
-***
-
-## Phase 1 Requirements
-
-### Availability 
-
-_[1.39]_ For every unit a person is associated with availability can be recorded for the following types:
-
-- _[1.3]_ Immediate Response (15mins)
-- _[1.4]_ Non-Response (tree job 1-2 hours)
-- _[1.5]_ OOAA Deployments
-
-_[1.2]_ Availability can be recorded as a day of the week or specific times of the day (e.g. 5p-10p). _[1.37]_ For usability, the default time increments can be configured (e.g. 15min, 30min, 1hr, 3hr, 6hr, 12hr, 24hr). The default is 1hr (assumed).
-
-_[1.38]_ If availability is not recorded, a person is considered available.
-
-_[1.29]_ Recurring availability can be repeated and applied to all futures dates (e.g. Mon-Thurs 5-10p). 
-
-_[1.30]_ At any time, a pattern of availability may be overridden for a single day without breaking the ongoing pattern. 
-
-_[1.7]_ Availability (future) can be edited at any time.
-
-_[1.47]_ Users may optionally record notes against any availability.
-
-_[1.54]_ A user may mark themselves as unavailable until a specified date (maximum 1 year).
-
-
-
-
-
-### Job Response
-
-### Usability
-
-_[1.50]_ On time sensitive screens (availability, job details), data should be real time (refreshed automatically when changes are made)
-
-## Phase 2 Requirements
-
-### Usability 
-
-_[1.73]_ If a mobile device has no connectivity allow the user to update the app offline (and changes load automatically once connectivity is restored)
-
-
-
 
 
 
