@@ -13,6 +13,8 @@ https://www.facebook.com/groups/126748784745892/133478080739629/
 * POC GitHub repo: http://github.com/NSWSESMembers/availability-poc
 * GraphQL API explorer: https://ses-availability-api.herokuapp.com/graphiql
 
+### API Design
+https://app.swaggerhub.com/apis/sjmcculloch/ses/1.0.0#/
 
 ### App POC Screens
 https://github.com/NSWSESMembers/availability-poc/wiki/Release-1.0-Screens
