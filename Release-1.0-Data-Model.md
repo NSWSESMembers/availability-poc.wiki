@@ -1,5 +1,5 @@
 # Availability App Data Model
 
-![](https://www.dropbox.com/s/4uikm5jpeyst8p3/app-data-model-11-12-12.png?dl=0)
+![](https://d33wubrfki0l68.cloudfront.net/a883fddd80139c05d45741c107dcaee3efcca574/5050f/images/post-assets/jamstack.png)
 
 
