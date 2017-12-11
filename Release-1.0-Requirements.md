@@ -24,11 +24,9 @@
 
 **[1.60]** Ability to search for a specific date or date range to view availability.
 
+### Events (Jobs)
 
-
-### Jobs
-
-**[9.4]** The solution shall allow users (available and unavailable) to respond to jobs regarding their attendance with a 'yes' or 'no'.
+**[9.4]** The solution shall allow users (available and unavailable) to respond to events regarding their attendance with a 'yes' or 'no'.
 
 **[9.6]** The solution shall notify the requesting user when a member has responded 'yes' 'or 'no' to a job.
 
