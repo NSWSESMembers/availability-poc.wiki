@@ -1,5 +1,7 @@
 ## Phase 1 Requirements
 
+The deliverables for this project are a *mobile* and *web* application. 
+
 ### Availability 
 
 **[1.39]** For every unit a person is associated with availability can be recorded for the following types:
@@ -24,6 +26,32 @@
 
 **[1.60]** Ability to search for a specific date or date range to view availability.
 
+#### Web Only
+
+**[1.8]** The solution shall display availability information via visual means (e.g. dashboard functionality)
+
+**[1.25]** The solution shall allow specified users to view member availability by member
+
+**[1.26]** They solution shall allow users to view member availability by date (time, day, week, month, year)
+
+**[1.33]** The solution shall allow specified members to report on non-availability of members
+
+**[1.34]** The solution shall allow users to send reminders to members to enter their availability 
+
+**[1.43]** The solution shall allow specified users to enter in availability on behalf of other users
+
+**[1.52]** All users can view availability/capability/currency of all members within Beacon
+
+**[1.53]** When viewing availability of an entire unit the list of unit members should appear in alphabetical order - ideally the user logging in would be at the top of the list
+
+**[1.55]** Member lists should include the SAP ID and the Member Name
+
+**[1.56]** Search functionality throughout should allow member searches by member firstname, member surname or SAP ID (or a combination)
+
+**[1.59]** Users should be able to create patterns that can be used at a State, Region, LGA or unit level
+
+**[1.62]** Availability should initially show the logged in member's own availability (ie as a landing page) but then allow the option to view all members within their unit (or the units they have access to )
+
 ### Events (Jobs)
 
 **[9.4]** The solution shall allow users (available and unavailable) to respond to events regarding their attendance with a 'yes' or 'no'.
@@ -44,9 +72,15 @@
 
 **[9.19]** The solution shall allow users to change their initial yes/no response.
 
+#### Mobile Only
+
 **[9.21]** Mobile device users should receive notifications regardless of whether or not the user is logged into the app
 
 **[9.22]** Allow users to select whether they will meet at the unit headquarters or at the job location
+
+#### Web Only
+
+**[1.6]** The solution shall allow users to utilise member availability information/data to create teams for deployment.
 
 ### Person
 
@@ -56,13 +90,21 @@
 
 ### Security
 
+#### Mobile Only
+
 **[1.40]** User shall only have to login once (until they nominate to log out)
+
+#### Web Only
+
+**[1.51]** The solution shall allow specified users to amend the user access of other users e.g. Admin level access
 
 ### Settings
 
 **[1.18]** Users can specify whether or not they receive requests regardless of their current availability status
 
 **[1.37]** The default time increments for availability can be configured in settings (e.g. 15min, 30min, 1hr, 3hr, 6hr, 12hr, 24hr). The default is 1hr (assumed).
+
+#### Mobile Only
 
 **[9.20]** The solution shall allow users to enable/disable geo location tracking in their settings. When enabled this will then show their location and ETA in relation to a job once they have responded yes to a job until they are either stooddown from a team or the team is stooddown or the job is complete.
 
@@ -75,7 +117,27 @@
 
 **[1.71]** App should show _about_ information (version number, support information, etc).
 
+#### Mobile Only
+
 **[1.73]** If a mobile device has no connectivity allow the user to update the app offline (and changes load automatically once connectivity is restored)
+
+#### Web Only
+
+**[1.57]** Able to select all units within a region or LGA for messaging/reporting/screen filtering
+
+**[1.58]** Able to select all members within a unit for messaging/reporting/screen filtering
+
+**[1.61]** Map view should be able to select state level (default) and then drill down to region or unit levels and see overall member available numbers.
+
+**[1.63]** Users will be able to message particular members filtered by one or more (or combination of) Regions, LGAs, Units, availability type on a particular date or date range (past, current and/or future), capabilities, member name, team (within unit). 
+
+**[1.64]** Generate a .csv file detailing member availability and/or member capability that can be printed or emailed using the functionality of the app that the data is opened in or using outlook to email.
+
+**[3.9]** The solution shall allow users to view a members list of capabilities, when selecting their name.
+
+**[3.12]** The solution shall allow specified users to run reports on members and capabilities (.xls/.csv data extraction – specific report types to be determined)
+
+**[3.16]** Users will be able to view all members by capability type at either a State, Region or Unit level and in the form of a list on screen, a report and visually on a map
 
 ***
 
