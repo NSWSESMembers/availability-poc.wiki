@@ -7,6 +7,16 @@ GET
 #### Authentication
 Bearer Token
 
+#### Optional Params
+* Identifier
+* StartDate
+* EndDate
+* SortField
+* SortOrder
+* PageSize
+* PageIndex
+* JobTypeIds
+
 #### Sample Response
 ```
 {
