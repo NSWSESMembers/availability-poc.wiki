@@ -22,5 +22,5 @@ https://github.com/NSWSESMembers/availability-poc/wiki/Release-1.0-Screens
 ### Release 1.0 Business Logic
 https://github.com/NSWSESMembers/availability-poc/wiki/Release-1.0-Business-Logic
 
-### beacon API Methods
-https://github.com/NSWSESMembers/availability-poc/wiki/beacon-API-Methods
+### Public API Methods
+https://github.com/NSWSESMembers/availability-poc/wiki/Public-API-Methods
