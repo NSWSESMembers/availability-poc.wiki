@@ -1,8 +1,11 @@
-**URL**
+### URL
 https://apitestbeacon.ses.nsw.gov.au/api/v2/authentication/login
 
-**Method**
+### Method
 POST
 
-**Request Body**
-`{ "Username": "400xxxxx", "Password": "SamplePassword" }`
+### Request Body
+`{ 
+    "Username": "400xxxxx",
+    "Password": "SamplePassword" 
+}`
