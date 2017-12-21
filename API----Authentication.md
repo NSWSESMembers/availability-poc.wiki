@@ -1,11 +1,18 @@
-### URL
+#### URL
 https://apitestbeacon.ses.nsw.gov.au/api/v2/authentication/login
 
-### Method
+#### Method
 POST
 
-### Request Body
-`{ 
+#### Request Body
+```
+{ 
     "Username": "400xxxxx",
     "Password": "SamplePassword" 
-}`
+}
+```
+
+#### Sample Response
+```
+{ "Raw": "{" access_token ":" eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6IkdMTi1QSlo5Y3p2QmxTT2ZORDdXNzZwcDlIcyIsImtpZCI6IkdMTi1QSlo5Y3p2QmxTT2ZORDdXNzZwcDlIcyJ9.eyJpc3MiOiJodHRwczovL2lkZW50aXR5dGVzdC5zZXMubnN3Lmdvdi5hdS9jb3JlIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRlc3Quc2VzLm5zdy5nb3YuYXUvY29yZS9yZXNvdXJjZXMiLCJleHAiOjE1MTM1NzM5MjcsIm5iZiI6MTUxMzU3MDMyNywiY2xpZW50X2lkIjoicHVibGljLmFwaSIsInNjb3BlIjoicHVibGljIiwic3ViIjoiNDAwNDA1NDUiLCJhdXRoX3RpbWUiOjE1MTM1NzAzMjcsImlkcCI6Imlkc3J2IiwiYW1yIjpbInBhc3N3b3JkIl19.cYdxUD1Jszlv2K6v - DoH - ti4i8koClWtfQZwafVlQIBxxzpO1Pa15C2BHcCnC0OZvV9uXfwbCWLgP283QkArSiwU5UzElzLCo - b1yitdfU - lD - d0PaJZlsXGPFpL9JmiC4g5ZioaJHZ4cfJbBiC4YQTIQKArZ2wl5zDmfuGaUOHYzSvbo0fPCeiKrxvZE0iujP0iTSHC0TPOyQw3pI - UNcWU6 - PxcVZt_o7AKtYjdSub0FTIXNNs_bSBGdvgQbD8eTbW4vSaaT0A1qLL - ZeB - mnqufIK3_w6FRcHNoH - qqWLQyQ2jRvod_VGeF406lYdvbn30p6ynZI2akgUqDGgLA "," expires_in ":3600," token_type ":" Bearer "}", "Json": { "access_token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6IkdMTi1QSlo5Y3p2QmxTT2ZORDdXNzZwcDlIcyIsImtpZCI6IkdMTi1QSlo5Y3p2QmxTT2ZORDdXNzZwcDlIcyJ9.eyJpc3MiOiJodHRwczovL2lkZW50aXR5dGVzdC5zZXMubnN3Lmdvdi5hdS9jb3JlIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRlc3Quc2VzLm5zdy5nb3YuYXUvY29yZS9yZXNvdXJjZXMiLCJleHAiOjE1MTM1NzM5MjcsIm5iZiI6MTUxMzU3MDMyNywiY2xpZW50X2lkIjoicHVibGljLmFwaSIsInNjb3BlIjoicHVibGljIiwic3ViIjoiNDAwNDA1NDUiLCJhdXRoX3RpbWUiOjE1MTM1NzAzMjcsImlkcCI6Imlkc3J2IiwiYW1yIjpbInBhc3N3b3JkIl19.cYdxUD1Jszlv2K6v-DoH-ti4i8koClWtfQZwafVlQIBxxzpO1Pa15C2BHcCnC0OZvV9uXfwbCWLgP283QkArSiwU5UzElzLCo-b1yitdfU-lD-d0PaJZlsXGPFpL9JmiC4g5ZioaJHZ4cfJbBiC4YQTIQKArZ2wl5zDmfuGaUOHYzSvbo0fPCeiKrxvZE0iujP0iTSHC0TPOyQw3pI-UNcWU6-PxcVZt_o7AKtYjdSub0FTIXNNs_bSBGdvgQbD8eTbW4vSaaT0A1qLL-ZeB-mnqufIK3_w6FRcHNoH-qqWLQyQ2jRvod_VGeF406lYdvbn30p6ynZI2akgUqDGgLA", "expires_in": 3600, "token_type": "Bearer" }, "IsHttpError": false, "HttpErrorStatusCode": 0, "HttpErrorReason": null, "AccessToken": "eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsIng1dCI6IkdMTi1QSlo5Y3p2QmxTT2ZORDdXNzZwcDlIcyIsImtpZCI6IkdMTi1QSlo5Y3p2QmxTT2ZORDdXNzZwcDlIcyJ9.eyJpc3MiOiJodHRwczovL2lkZW50aXR5dGVzdC5zZXMubnN3Lmdvdi5hdS9jb3JlIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRlc3Quc2VzLm5zdy5nb3YuYXUvY29yZS9yZXNvdXJjZXMiLCJleHAiOjE1MTM1NzM5MjcsIm5iZiI6MTUxMzU3MDMyNywiY2xpZW50X2lkIjoicHVibGljLmFwaSIsInNjb3BlIjoicHVibGljIiwic3ViIjoiNDAwNDA1NDUiLCJhdXRoX3RpbWUiOjE1MTM1NzAzMjcsImlkcCI6Imlkc3J2IiwiYW1yIjpbInBhc3N3b3JkIl19.cYdxUD1Jszlv2K6v-DoH-ti4i8koClWtfQZwafVlQIBxxzpO1Pa15C2BHcCnC0OZvV9uXfwbCWLgP283QkArSiwU5UzElzLCo-b1yitdfU-lD-d0PaJZlsXGPFpL9JmiC4g5ZioaJHZ4cfJbBiC4YQTIQKArZ2wl5zDmfuGaUOHYzSvbo0fPCeiKrxvZE0iujP0iTSHC0TPOyQw3pI-UNcWU6-PxcVZt_o7AKtYjdSub0FTIXNNs_bSBGdvgQbD8eTbW4vSaaT0A1qLL-ZeB-mnqufIK3_w6FRcHNoH-qqWLQyQ2jRvod_VGeF406lYdvbn30p6ynZI2akgUqDGgLA", "IdentityToken": null, "Error": null, "IsError": false, "ExpiresIn": 3600, "TokenType": "Bearer", "RefreshToken": null }
+```
