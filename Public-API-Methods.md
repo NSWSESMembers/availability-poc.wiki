@@ -4,3 +4,4 @@
 4. [People Search](https://github.com/NSWSESMembers/availability-poc/wiki/API-(People-Search))
 5. [Subscribe to Job Updates](https://github.com/NSWSESMembers/availability-poc/wiki/API-(Subscribe-to-Job-Updates))
 6. [Unsubscribe from Job Updates](https://github.com/NSWSESMembers/availability-poc/wiki/API-(Unsubscribe-from-Job-Updates))
+7. [Update Job Updates Subscription](https://github.com/NSWSESMembers/availability-poc/wiki/API-(Update-Job-Updates-Subscription))
