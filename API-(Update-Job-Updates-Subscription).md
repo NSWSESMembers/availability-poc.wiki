@@ -1,5 +1,5 @@
 #### URL
-https://apitestbeacon.ses.nsw.gov.au/api/v2/webhooks/update-subscription/job-updates/<id>
+https://apitestbeacon.ses.nsw.gov.au/api/v2/webhooks/update-subscription/job-updates/{id}
 
 #### Method
 PUT
