@@ -1,18 +1,14 @@
-#### URL
-https://apitestbeacon.ses.nsw.gov.au/api/v2/authentication/login
+#### Auth URL
+https://identitytest.ses.nsw.gov.au/core/connect/authorize
 
-#### Method
-POST
+#### Grant Type
+Implicit
 
-#### Request Body
-```
-{ 
-    "Username": "400xxxxx",
-    "Password": "SamplePassword" 
-}
-```
+### Callback URL
+https://public-api-test/redirect
 
-#### Sample Response
-```
-{ "Raw": "{" access_token ":"<access token>"," expires_in ":3600," token_type ":" Bearer "}", "Json": { "access_token": "<access token>", "expires_in": 3600, "token_type": "Bearer" }, "IsHttpError": false, "HttpErrorStatusCode": 0, "HttpErrorReason": null, "AccessToken": "<access token>", "IdentityToken": null, "Error": null, "IsError": false, "ExpiresIn": 3600, "TokenType": "Bearer", "RefreshToken": null }
-```
+#### Client Id
+public.api
+
+### Scope
+public
