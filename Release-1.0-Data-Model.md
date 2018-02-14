@@ -26,6 +26,8 @@ At a high level the data entities are:
 
 **EventResponse**: The details about a user responding to an event.
 
+**EventMarker**: The location of the event.
+
 **Device**: The details about a user's device.
 
 ## External Sources of Data
