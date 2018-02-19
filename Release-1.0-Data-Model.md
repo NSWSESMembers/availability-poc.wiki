@@ -26,7 +26,7 @@ At a high level the data entities are:
 
 **EventResponse**: The details about a user responding to an event.
 
-**EventMarker**: Places of interest for an event (scene, HQ or a meeting point)
+**EventLocation**: Places of interest for an event (scene, HQ or a meeting point), as well as the destination the user is attending
 
 **Device**: The details about a user's device.
 
