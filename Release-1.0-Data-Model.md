@@ -1,5 +1,15 @@
 # Availability App Data Model
 
+## Data Model (19/02/2018) - f06a0b6
+Generated with [schemacrawler](https://github.com/schemacrawler/SchemaCrawler/releases) with the command
+
+```
+bash schemacrawler-14.19.01-distribution/examples/diagram/sqlite_diagram.sh <path to sqlite.db>
+```
+
+
+
+
 ## Data Model (15/02/2018)
 
 ![](https://www.smcculloch.com/images/share/dbModel20181502.png)
