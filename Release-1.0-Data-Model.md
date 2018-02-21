@@ -6,13 +6,9 @@ Generated with [schemacrawler](https://github.com/schemacrawler/SchemaCrawler/re
 ```
 bash schemacrawler-14.19.01-distribution/examples/diagram/sqlite_diagram.sh <path to sqlite.db>
 ```
-![](https://github.com/NSWSESMembers/availability-poc/wiki/schemacrawler-e3d21c5d-55e2-4586-88b6-c2500bfbf997.pdf)
 
+[Schemacrawler Generated Model](https://github.com/NSWSESMembers/availability-poc/wiki/schemacrawler-e3d21c5d-55e2-4586-88b6-c2500bfbf997.pdf)
 
-
-## Data Model (15/02/2018)
-
-![](https://www.smcculloch.com/images/share/dbModel20181502.png)
 
 ## Entity Explanation
 
